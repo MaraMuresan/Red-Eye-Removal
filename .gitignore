@@ -11,6 +11,9 @@ Release/
 x64/
 x86/
 
+# External libraries
+Project/OpenCV/
+
 # Compiled files
 *.exe
 *.pdb
